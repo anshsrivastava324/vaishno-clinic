@@ -1,4 +1,4 @@
-# Vaishno Clinic WhatsApp AI — v2.0
+# Ansh's Clinic WhatsApp — v2.0
 
 AI receptionist for Ansh's Clinic, Gorakhpur with granular slot booking, concurrency handling, evening reminders, and admin controls.
 AI receptionist for Ansh's Clinic, Gorakhpur — WhatsApp booking bot with granular slot booking, concurrency-safe locking, evening reminders, and admin controls, backed by Google Sheets.
