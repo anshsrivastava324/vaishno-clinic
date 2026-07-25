@@ -18,16 +18,16 @@ const { invalidateCache } = require('./appointments/slotManager');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-app.use(bodyParser.json());
-app.use(bodyParser.urlencoded({ extended: true }));
+// app.use(bodyParser.json());
+// app.use(bodyParser.urlencoded({ extended: true }));
 
-app.use(bodyParser.json());
-app.use(bodyParser.urlencoded({ extended: true }));
+// app.use(bodyParser.json());
+// app.use(bodyParser.urlencoded({ extended: true }));
 
-app.use((req, res, next) => {
-    console.log("REQUEST:", req.method, req.originalUrl);
-    next();
-});
+// app.use((req, res, next) => {
+//     console.log("REQUEST:", req.method, req.originalUrl);
+//     next();
+// });
 
 // ─── WhatsApp webhook ─────────────────────────────────────────
 app.use('/whatsapp', metaWebhook);
@@ -123,7 +123,7 @@ app.get('/admin/debug/tabs', async (req, res) => {
 app.get('/health', (req, res) =>
   res.json({
     status: 'ok',
-    clinic: 'Vaishno Clinic',
+    clinic: "Ansh's Clinic",
     version: '2.0',
     doctorBlockedTomorrow: isDoctorUnavailableTomorrow(),
     timestamp: new Date().toISOString(),
@@ -282,7 +282,7 @@ function startServer(port = PORT) {
   })();
 
   return app.listen(port, () =>
-    console.log(`🏥 Vaishno Clinic AI v2.0 running on port ${port}\n` +
+    console.log(`🏥 Ansh's Clinic AI v2.0 running on port ${port}\n` +
                 `📋 Tabs setup: http://localhost:${port}/admin/setup?secret=${process.env.ADMIN_SECRET}`)
   );
 }

@@ -402,7 +402,7 @@ async function _handleAskTimeSlot(from, text, session) {
         `⏰ Time: *${displayTime}*\n` +
         `👥 Type: *${session.patientType} Patient*\n` +
         `💰 Fees: *₹${session.fee}*\n` +
-        `📍 33, Kasya Road, Gorakhpur\n\n` +
+        `📍 MMMUT, Gorakhpur\n\n` +
         `Sab theek hai? Confirm karein:`,
       buttons: [
         { id: 'confirm_yes', title: '✅ Haan, Confirm!' },
@@ -492,7 +492,7 @@ async function _handleConfirm(from, text, session) {
       `${sessionEmoji} Session: *${session.selectedSession}*\n` +
       `⏰ Time: *${displayTime}*\n` +
       `💰 Fees: *₹${session.fee}* (clinic mein pay karein)\n` +
-      `📍 33, Kasya Road, Near Dayalu Bagh Katra,\n   Thana Cantt, Gorakhpur, UP\n\n` +
+      `📍 MMMUT, Gorakhpur, UP\n\n` +
       `⚠️ *Please *${displayTime}* par pahunchein* — thodi der baad slot cancel ho sakta hai.\n\n` +
       `Koi sawaal: 📞 *${clinic.fallbackPhone}*\n` +
       `_Main menu: menu_\n\n` +

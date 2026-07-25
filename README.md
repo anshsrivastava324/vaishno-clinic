@@ -1,7 +1,11 @@
 # Vaishno Clinic WhatsApp AI — v2.0
 
-AI receptionist for Vaishno Clinic, Gorakhpur with granular slot booking, concurrency handling, evening reminders, and admin controls.
-AI receptionist for Vaishno Clinic, Gorakhpur — WhatsApp booking bot with granular slot booking, concurrency-safe locking, evening reminders, and admin controls, backed by Google Sheets.
+AI receptionist for Ansh's Clinic, Gorakhpur with granular slot booking, concurrency handling, evening reminders, and admin controls.
+AI receptionist for Ansh's Clinic, Gorakhpur — WhatsApp booking bot with granular slot booking, concurrency-safe locking, evening reminders, and admin controls, backed by Google Sheets.
+
+##Click on the link to use: 
+
+<a href="https://wa.me/915514001532?text=Hi">https://wa.me/915514001532?text=Hi</>
 
 ## What's New in v2.0
 

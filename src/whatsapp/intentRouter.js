@@ -46,7 +46,7 @@ const IntentRouter = {
 
       case 'TIMING':
         await MetaSender.sendText(from,
-          `🕐 *Vaishno Clinic — Timings*\n\n` +
+          `🕐 *Ansh's Clinic — Timings*\n\n` +
           `🌅 *Morning:* 9:00 AM – 1:00 PM\n` +
           `🌆 *Evening:* 3:00 PM – 6:00 PM\n` +
           `📅 *Days:* Monday to Friday\n\n` +
@@ -57,7 +57,7 @@ const IntentRouter = {
 
       case 'FEES':
         await MetaSender.sendText(from,
-          `💰 *Vaishno Clinic — Fees*\n\n` +
+          `💰 *Ansh's Clinic — Fees*\n\n` +
           `🆕 Naya Patient: *₹${clinic.fees.naya}*\n` +
           `👴 Purana Patient: *₹${clinic.fees.purana}*\n\n` +
           `Fees clinic mein pay karein (cash).\n` +
@@ -67,8 +67,8 @@ const IntentRouter = {
 
       case 'LOCATION':
         await MetaSender.sendText(from,
-          `📍 *Vaishno Clinic — Location*\n\n` +
-          `33, Kasya Road,\nNear Dayalu Bagh Katra,\nThana Cantt, Gorakhpur, UP\n\n` +
+          `📍 *Ansh's Clinic — Location*\n\n` +
+          `MMMUT, Gorakhpur, UP\n\n` +
           `🗺️ *Google Maps:*\n${clinic.googleMapsLink}\n\n` +
           `📞 Phone: *${clinic.fallbackPhone}*\n\n` +
           `_Upar diye link par tap karein — GPS se navigate kar sakte hain._`
@@ -77,7 +77,7 @@ const IntentRouter = {
 
       case 'CONTACT':
         await MetaSender.sendText(from,
-          `📞 *Vaishno Clinic — Contact*\n\n` +
+          `📞 *Ansh's Clinic — Contact*\n\n` +
           `Helpline: *${clinic.fallbackPhone}*\n\n` +
           `WhatsApp par bhi appointment book kar sakte hain:\n` +
           `*appointment* type karein\n\nMain menu: *menu*`

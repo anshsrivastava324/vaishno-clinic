@@ -1,10 +1,10 @@
 module.exports = {
-  name: "Vaisno Clinic",
-  doctor: 'Ramesh Singh',
-  address: '33, Kasya Road, Near Dayalu Bagh Katra, Thana Cantt, Gorakhpur, UP',
-  googleMapsLink: 'https://maps.app.goo.gl/UEUaoYukZ1q2vo6T9',
-  fallbackPhone: process.env.FALLBACK_NUMBER || '7521021339',
-  ownerPhone: process.env.OWNER_WHATSAPP_NUMBER || process.env.FALLBACK_NUMBER || '7521021339',
+  name: "Ansh's Clinic",
+  doctor: 'Ansh Srivastava',
+  address: 'MMMUT, Gorakhpur, UP',
+  googleMapsLink: 'https://maps.app.goo.gl/M8QaYAeup8hazPNr9',
+  fallbackPhone: process.env.FALLBACK_NUMBER || '+915514001532',
+  ownerPhone: process.env.OWNER_WHATSAPP_NUMBER || process.env.FALLBACK_NUMBER || '+915514001532',
 
   fees: { naya: 600, purana: 400 },
 
