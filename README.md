@@ -5,7 +5,7 @@ AI receptionist for Ansh's Clinic, Gorakhpur — WhatsApp booking bot with granu
 
 ##Click on the link to use: 
 
-<a href="https://wa.me/915514001532?text=Hi">https://wa.me/915514001532?text=Hi</>
+https://wa.me/915514001532?text=Hi
 
 ## What's New in v2.0
 
