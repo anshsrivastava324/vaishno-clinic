@@ -1,3 +1,5 @@
 node_modules/
 .env
+register.js
+keyss.txt
 *.log
