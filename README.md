@@ -3,7 +3,7 @@
 AI receptionist for Ansh's Clinic, Gorakhpur with granular slot booking, concurrency handling, evening reminders, and admin controls.
 AI receptionist for Ansh's Clinic, Gorakhpur — WhatsApp booking bot with granular slot booking, concurrency-safe locking, evening reminders, and admin controls, backed by Google Sheets.
 
-##Click on the link to use: 
+## Click on the link to use: 
 
 https://wa.me/915514001532?text=Hi
 
