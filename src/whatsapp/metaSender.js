@@ -2,7 +2,7 @@
 
 const axios = require('axios');
 
-const API_VERSION = process.env.META_API_VERSION || 'v20.0';
+const API_VERSION = process.env.META_API_VERSION || 'v25.0';
 const PHONE_NUMBER_ID = process.env.META_PHONE_NUMBER_ID;
 const ACCESS_TOKEN = process.env.META_WHATSAPP_TOKEN;
 
